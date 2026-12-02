@@ -1,0 +1,193 @@
+body {
+    background-color: #0B0D12;
+}
+
+/* Font, text coloring, and design for description */
+@font-face {
+    font-family: "Impact Strive";
+    src: url("Assets/impact-strive.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Impact Strive", Impact, sans-serif;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 64px;
+}
+
+h2, h3, h4, h5, h6, p{
+    color: #e8ecf5;
+}
+
+/* Header Elements */
+.logo {
+    display: block;
+    width: 512px;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+    margin-top: 20px;
+}
+
+hr {
+    color: #D62839;
+}
+
+/* Overview div */
+
+.overview {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    
+}
+
+.overview h2 {
+    font-size: 48px;
+}
+
+.overview p {
+    font-size: 20px;
+}
+
+#description, #trailer {
+    border: 2px solid #D62839;
+    padding: 12px;
+    margin-bottom: 12px;
+    width: 80%;
+    margin-inline: auto;
+    margin-top: 12px;
+    background: linear-gradient(110deg, #391219 0%, #211217 40%, #151315 100%);
+}
+
+#characters h2 {
+    font-size: 48px;
+}
+
+#trailer video {
+    margin-inline: auto;
+    margin-bottom: 24px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Character buttons */
+#characters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+#characters > h2 {
+    flex-basis: 100%;
+    text-align: center;
+}
+
+.character-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(110deg, #391219 0%, #211217 40%, #151315 100%);
+    border-color: #D62839;
+}
+
+/* AI wrote the animation because I wanted to learn and see it*/ 
+.character-card {
+    position: relative;
+}
+
+.character-card::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border: 2px solid transparent;
+    border-image: linear-gradient(to right, #D62839, #E8C98A) 1;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 250ms ease;
+}
+
+.character-card:hover::after {
+    opacity: 1;
+}
+.character-name {
+    text-align: center;
+    font-size: 24px;
+    color: #E8C98A;
+}
+
+.character-image {
+    height: 180px;
+    width: 180px;
+    object-fit: contain;
+
+}
+
+/* Modal Stuff */
+#character-dialog {
+    background: linear-gradient(110deg, #391219 0%, #211217 40%, #151315 100%);
+    height: 90%;
+    width: 960px;
+    border: 2px solid #D62839;
+}
+
+.modal-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-left: 24px;
+}
+
+#modal-art {
+    flex: none;
+    width: min(50%, 360px);
+    align-self: center;
+    height: auto;
+    margin: 0;
+    margin-right: 24px;
+}
+
+.modal-details {
+    flex: 1;
+    min-width: 0;
+}
+
+#character-dialog h2 {
+    font-size: 48px;
+}
+
+#character-dialog h3 {
+    font-size: 32px;
+}
+
+#character-dialog p {
+    font-size: 24px;
+    color: #e8ecf5;
+}
+
+#modal-pros, #modal-cons {
+    color: #e8ecf5;
+}
+
+.modal-layout ul {
+    font-size: 18px;
+}
+
+.modal-layout button {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    margin: 0;
+}
+
+
+
+

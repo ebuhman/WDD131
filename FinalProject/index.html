@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ethan Buhman">
+    <meta name="description" content="Final Project">
+    <link rel="icon" type="image/x-icon" href="ProjectPlan/icons8-guilty-gear-logo-16.png">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="characterCard.js"></script>
+    <title>Guilt Gear Roster</title>
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="Assets/GuiltyGear_Strive_Logo_Positive.webp">
+        <h1 id="title">Character Guide</h1>
+        <hr>
+    </header>
+    <div class="overview">
+        <div id="description">
+            <h2>Overview</h2>
+            <p><strong>Release date:</strong> June 11, 2021</p>
+            <p>Since the release of the original GUILTY GEAR in 1998, the series has continued for over 25 years—this is
+                the latest entry in the long-running fighting game franchise.
+                Featuring fully revamped “2.5D” visuals, dynamic cinematic camera work, and an electrifying rock
+                soundtrack that fuels every battle.
+                With a relentless focus on delivering pure exhilaration, the game has evolved into an experience that
+                more players can enjoy for longer than ever before.
+                Experience the most satisfying and responsive gameplay in the series’ history!</p>
+        </div>
+        <div id="trailer">
+            <h2>Game Trailer</h2>
+            <video controls width="1280" height="720" poster="thumbnail.jpg">
+                <source src="Assets/GuiltyGearStriveTrailer.mp4">
+                <track src="captions_en.vtt" kind="captions" srclang="en" label="English">
+            </video>
+        </div>
+    </div>
+    <div id="characters">
+        <h2>Choose a Character</h2>
+        <!--Add character buttons here. Each button will be a button with an image and a span-->
+    </div>
+    <dialog id="character-dialog" aria-labelledby="modal-name">
+        <h2 id="modal-name"></h2>
+
+        <div class="modal-layout">
+            <img id="modal-art" alt="">
+
+            <div class="modal-details">
+                <p>Archetype: <span id="modal-type"></span></p>
+                <p>Ease of use: <span id="modal-ease"></span></p>
+
+                <h3>Pros</h3>
+                <ul id="modal-pros"></ul>
+
+                <h3>Cons</h3>
+                <ul id="modal-cons"></ul>
+
+                <form method="dialog">
+                    <button type="submit">Close</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
+</body>
+
+</html>
