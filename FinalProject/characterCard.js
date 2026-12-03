@@ -4,14 +4,14 @@ const characterGrid = document.querySelector("#characters");
 const dialog = document.querySelector('#character-dialog');
 
 function fillList(selector, items) {
-  const list = dialog.querySelector(selector);
-  const listItems = items.map((text) => {
-    const item = document.createElement("li");
-    item.textContent = text;
-    return item;
-  });
+    const list = dialog.querySelector(selector);
+    const listItems = items.map((text) => {
+        const item = document.createElement("li");
+        item.textContent = text;
+        return item;
+    });
 
-  list.replaceChildren(...listItems);
+    list.replaceChildren(...listItems);
 }
 
 characters.forEach((character) => {
@@ -25,6 +25,10 @@ characters.forEach((character) => {
     image.src = character.image;
     image.alt = `${character.name} image`;
     image.classList.add("character-image");
+
+    image.loading = "lazy";
+    image.width = 180;
+    image.height = 180;
 
     const characterName = document.createElement('span');
     if (character.name == "Bedman") {
