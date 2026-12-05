@@ -51,7 +51,7 @@ characters.forEach((character) => {
         fillList("#modal-cons", character.cons);
 
         const art = dialog.querySelector("#modal-art");
-        art.src = `Assets/Characters/${character.name}.png`;
+        art.src = `Assets/Characters/${encodeURIComponent(character.name)}.webp`;
 
 
         dialog.showModal();
